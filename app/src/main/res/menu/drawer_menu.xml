@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:title="Home"/>
+    <item android:id="@+id/nav_Films" android:title="Films"/>
+    <item android:id="@+id/nav_offers" android:title="Offers"/>
+    <item android:id="@+id/nav_Info" android:title="Information"/>
+    <item android:id="@+id/nav_Reviews" android:title="Feedback"/>
+    <item android:id="@+id/nav_Help" android:title="Help"/>
+
+
+</menu>
